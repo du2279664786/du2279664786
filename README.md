@@ -11,6 +11,18 @@
 
 ---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=du2279664786&show_icons=true&include_all_commits=true&count_private=true&theme=jolly" alt="Jiang Dong's GitHub Stats" width="560" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=du2279664786&theme=jolly" alt="Jiang Dong's GitHub Streak" width="560" />
+</p>
+
+---
+
 ### ✨ Featured Project
 
 #### [<img src="https://raw.githubusercontent.com/du2279664786/codex-ecg/main/assets/logo.svg" width="22" align="absmiddle" /> Codex ECG](https://github.com/du2279664786/codex-ecg) &nbsp;[![Stars](https://img.shields.io/github/stars/du2279664786/codex-ecg?style=flat-square&color=38bdf8)](https://github.com/du2279664786/codex-ecg)
@@ -32,11 +44,3 @@ Inline status bar &amp; HUD for **OpenAI Codex Desktop (macOS)** — live ECG ac
 | [**CUMCM**](https://github.com/du2279664786/CUMCM) | 全国大学生数学建模竞赛 · 山东省一等奖 |
 | [**JLU_Data_Structures_Record**](https://github.com/du2279664786/JLU_Data_Structures_Record) | 数据结构代码学习记录（C++） |
 | [**du2279664786.github.io**](https://du2279664786.github.io/) | 个人技术博客 |
-
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=du2279664786&theme=jolly&hide_border=true" alt="GitHub Streak for du2279664786" width="560" />
-</p>
